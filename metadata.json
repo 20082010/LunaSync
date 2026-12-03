@@ -1,0 +1,6 @@
+{
+  "name": "LunaSync 多人经期与周期预测系统",
+  "description": "安全私密的多人经期周期管理与科学预测系统，支持多成员切换、多生日历同步比对、经期/安全期/危险期智能预测与密码锁屏防护。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
